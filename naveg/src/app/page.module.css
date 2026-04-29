@@ -1,0 +1,89 @@
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f0f0f0;
+}
+
+.header {
+  background-color: #808080;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.titulo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #000;
+  margin: 0;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btnFrontend {
+  background-color: #ffff00;
+  color: #000;
+}
+
+.btnFrontend:hover {
+  background-color: #e6e600;
+}
+
+.btnBackend {
+  background-color: #00cc00;
+  color: #fff;
+}
+
+.btnBackend:hover {
+  background-color: #00b300;
+}
+
+.btnMobile {
+  background-color: #00cccc;
+  color: #000;
+}
+
+.btnMobile:hover {
+  background-color: #00b3b3;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: #fff;
+}
+
+.bem_vindo {
+  font-size: 60px;
+  font-style:italic;
+  text-align: center;
+  color: #000;
+  max-width: 800px;
+  line-height: 1.4;
+  margin: 0;
+}
